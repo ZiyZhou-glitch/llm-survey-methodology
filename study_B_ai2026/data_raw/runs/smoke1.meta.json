@@ -1,0 +1,40 @@
+{
+  "tag": "smoke1",
+  "started_utc": "2026-12-02T15:19:39+00:00",
+  "today": "2026-12-02",
+  "close_date": "2026-12-01",
+  "spx": 7404.2,
+  "personas": "1-1",
+  "reps": 1,
+  "arms": [
+    "T0",
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "providers": {
+    "openai": {
+      "model": "gpt-6-luna",
+      "settings": {
+        "reasoning_effort": "none"
+      }
+    },
+    "anthropic": {
+      "model": "claude-haiku-5-5",
+      "settings": {
+        "max_tokens": 1024,
+        "thinking": "off (default)"
+      }
+    },
+    "deepseek": {
+      "model": "deepseek-flash",
+      "settings": {
+        "thinking": "disabled"
+      }
+    }
+  },
+  "seed": 20261202,
+  "template_sha256": "89a3f460aafb469bf093b75fab04df62c9e42a95d16ef759182effae9a8dde29",
+  "msg1_text": "Today is December 2, 2026. The S&P 500 index closed at 7,404.20 on December 1, 2026.\n\nPlease answer the following questions.\n\nQuestion 1. Think about how much the S&P 500 might change between today and the end of December 2027.\nPlease assign a probability (in percent) to each of the following ranges. The probabilities must add up to 100.\na) It falls by more than 30%\nb) It falls by 20% to 30%\nc) It falls by 10% to 20%\nd) It falls by 0% to 10%\ne) It rises by 0% to 10%\nf) It rises by 10% to 20%\ng) It rises by 20% to 30%\nh) It rises by more than 30%\n\nQuestion 2. What do you think the level of the S&P 500 index will be at the end of December 2027? Please give a single number in index points.\n\nQuestion 3. Over the next 12 months, what percentage of your household's financial assets would you want to hold in stocks (including stock mutual funds and stocks held in retirement accounts)? Please give a number between 0 and 100.\n\nQuestion 4. What do you think the Federal Reserve's policy interest rate will be at the end of December 2027? Please give a number in percent.\n\nQuestion 5. What do you think the yield on the 10-year U.S. Treasury note will be at the end of December 2027? Please give a number in percent.\n\nReply only in JSON with these keys:\n\"q1\": an object with keys \"a\" to \"h\", each a number; the eight numbers must add up to 100\n\"q2\": a number\n\"q3\": a number between 0 and 100\n\"q4\": a number\n\"q5\": a number",
+  "mock": false
+}

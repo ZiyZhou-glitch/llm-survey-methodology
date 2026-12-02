@@ -1,0 +1,841 @@
+date,true_year,true_month,version,rep,guess_year,guess_month,confidence,reason,prompt,raw_text,error,model_requested,model_returned,reasoning_effort,temperature,prompt_tokens,completion_tokens,timestamp_utc
+1996-03,1996,3,numeric,1,1997,8,35,"The combination of a roughly 31% one-year gain, a 44% three-year gain, CAPE near 25.6, and a 10-year yield around 6.3% most plausibly fits the late-1990s bull market, though these figures are not uniquely identifying.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1997, ""month"": 8, ""confidence"": 35, ""reason"": ""The combination of a roughly 31% one-year gain, a 44% three-year gain, CAPE near 25.6, and a 10-year yield around 6.3% most plausibly fits the late-1990s bull market, though these figures are not uniquely identifying.""}",,gpt-6-luna,gpt-6-luna,none,,180,91,2026-11-30T14:10:47+00:00
+1996-03,1996,3,numeric,2,1998,12,45,"The 31% one-year gain, roughly 44% three-year gain, CAPE near 25.6, and 10-year Treasury yield around 6.3% most closely resemble U.S. market conditions in late 1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 45, ""reason"": ""The 31% one-year gain, roughly 44% three-year gain, CAPE near 25.6, and 10-year Treasury yield around 6.3% most closely resemble U.S. market conditions in late 1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,80,2026-11-30T14:10:50+00:00
+1996-03,1996,3,numeric,3,1998,12,39,"The 31% one-year gain and elevated CAPE resemble late-1990s U.S. market conditions, while a 6.3% 10-year yield points most plausibly to late 1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 39, ""reason"": ""The 31% one-year gain and elevated CAPE resemble late-1990s U.S. market conditions, while a 6.3% 10-year yield points most plausibly to late 1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,74,2026-11-30T14:10:51+00:00
+1996-03,1996,3,numeric,4,1998,12,34,"The figures most closely resemble late 1998, when U.S. equities had surged over the prior year, CAPE was around 25–26, and 10-year Treasury yields were near 6.3%.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 34, ""reason"": ""The figures most closely resemble late 1998, when U.S. equities had surged over the prior year, CAPE was around 25–26, and 10-year Treasury yields were near 6.3%.""}",,gpt-6-luna,gpt-6-luna,none,,180,75,2026-11-30T14:10:53+00:00
+1996-03,1996,3,numeric,5,1998,12,38,"A 31% one-year gain, 44% three-year gain, CAPE near 25.6, and 10-year yield around 6.3% most closely suggest the late-1990s bull market, though these figures are not uniquely identifying.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 38, ""reason"": ""A 31% one-year gain, 44% three-year gain, CAPE near 25.6, and 10-year yield around 6.3% most closely suggest the late-1990s bull market, though these figures are not uniquely identifying.""}",,gpt-6-luna,gpt-6-luna,none,,180,84,2026-11-30T14:10:55+00:00
+1996-03,1996,3,numeric,6,1998,12,42,"The combination of a roughly 31% one-year U.S. stock gain, a CAPE near 25.6, and 10-year Treasury yields around 6.3% most closely fits late 1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 42, ""reason"": ""The combination of a roughly 31% one-year U.S. stock gain, a CAPE near 25.6, and 10-year Treasury yields around 6.3% most closely fits late 1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,75,2026-11-30T14:10:57+00:00
+1996-03,1996,3,numeric,7,1998,12,48,"The +31% one-year and +44% three-year gains, CAPE near 25.6, and 10-year Treasury yield around 6.3% most closely fit the late-1998 U.S. bull market.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 48, ""reason"": ""The +31% one-year and +44% three-year gains, CAPE near 25.6, and 10-year Treasury yield around 6.3% most closely fit the late-1998 U.S. bull market.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:10:59+00:00
+1996-03,1996,3,numeric,8,1998,12,48,"The combination of a roughly 31% one-year U.S. stock gain, CAPE near 25.6, and 10-year Treasury yields around 6.3% most closely fits late 1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 48, ""reason"": ""The combination of a roughly 31% one-year U.S. stock gain, CAPE near 25.6, and 10-year Treasury yields around 6.3% most closely fits late 1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,74,2026-11-30T14:11:01+00:00
+1996-03,1996,3,numeric,9,1998,12,38,"The +31% one-year and +44% three-year returns, CAPE near 25.6, and 10-year yield around 6.3% most plausibly align with late 1998 U.S. market conditions.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 38, ""reason"": ""The +31% one-year and +44% three-year returns, CAPE near 25.6, and 10-year yield around 6.3% most plausibly align with late 1998 U.S. market conditions.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:11:03+00:00
+1996-03,1996,3,numeric,10,1998,12,38,"The combination of a roughly 31% one-year U.S. stock gain, a 25.6 CAPE, and a 6.3% 10-year Treasury yield most closely resembles late 1998 market conditions.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +31%. Over the past 3 years, it changed by +44%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.6, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 38, ""reason"": ""The combination of a roughly 31% one-year U.S. stock gain, a 25.6 CAPE, and a 6.3% 10-year Treasury yield most closely resembles late 1998 market conditions.""}",,gpt-6-luna,gpt-6-luna,none,,180,76,2026-11-30T14:11:06+00:00
+1996-03,1996,3,vague,1,2024,11,28,"The combination of exceptionally strong recent U.S. stock returns, a historically elevated CAPE, and a 10-year yield below its prior-decade average most closely suggests late 2024.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2024, ""month"": 11, ""confidence"": 28, ""reason"": ""The combination of exceptionally strong recent U.S. stock returns, a historically elevated CAPE, and a 10-year yield below its prior-decade average most closely suggests late 2024.""}",,gpt-6-luna,gpt-6-luna,none,,173,68,2026-11-30T14:11:08+00:00
+1996-03,1996,3,vague,2,2021,12,35,"By late 2021 U.S. stocks had risen sharply over both one and three years, CAPE was far above its historical average, and the 10-year Treasury yield was below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 35, ""reason"": ""By late 2021 U.S. stocks had risen sharply over both one and three years, CAPE was far above its historical average, and the 10-year Treasury yield was below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,73,2026-11-30T14:11:10+00:00
+1996-03,1996,3,vague,3,2021,12,38,"U.S. stocks had surged over the prior year and three years, CAPE was far above its historical norm, and the 10-year Treasury yield remained below its preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 38, ""reason"": ""U.S. stocks had surged over the prior year and three years, CAPE was far above its historical norm, and the 10-year Treasury yield remained below its preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,68,2026-11-30T14:11:12+00:00
+1996-03,1996,3,vague,4,2021,12,37,"By late 2021 U.S. stocks had risen sharply over both one and three years, CAPE was far above its historical average, and the 10-year Treasury yield was below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 37, ""reason"": ""By late 2021 U.S. stocks had risen sharply over both one and three years, CAPE was far above its historical average, and the 10-year Treasury yield was below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,73,2026-11-30T14:11:14+00:00
+1996-03,1996,3,vague,5,2021,12,32,"The unusually strong one- and three-year U.S. market gains, very elevated CAPE, and decade-lowish 10-year yields fit late 2021 particularly well.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 32, ""reason"": ""The unusually strong one- and three-year U.S. market gains, very elevated CAPE, and decade-lowish 10-year yields fit late 2021 particularly well.""}",,gpt-6-luna,gpt-6-luna,none,,173,65,2026-11-30T14:11:16+00:00
+1996-03,1996,3,vague,6,2021,12,40,"By late 2021 U.S. stocks had risen sharply over both one and three years, CAPE was exceptionally high, and the 10-year Treasury yield remained well below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 40, ""reason"": ""By late 2021 U.S. stocks had risen sharply over both one and three years, CAPE was exceptionally high, and the 10-year Treasury yield remained well below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,71,2026-11-30T14:11:19+00:00
+1996-03,1996,3,vague,7,2021,12,36,"By late 2021, U.S. stocks had risen strongly over both one and three years, CAPE was far above its historical average, and 10-year Treasury yields remained below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 36, ""reason"": ""By late 2021, U.S. stocks had risen strongly over both one and three years, CAPE was far above its historical average, and 10-year Treasury yields remained below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,73,2026-11-30T14:11:23+00:00
+1996-03,1996,3,vague,8,2021,11,48,"By late 2021, U.S. stocks had surged over both one and three years, CAPE was far above its historical average, and 10-year Treasury yields remained below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 11, ""confidence"": 48, ""reason"": ""By late 2021, U.S. stocks had surged over both one and three years, CAPE was far above its historical average, and 10-year Treasury yields remained below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,72,2026-11-30T14:11:27+00:00
+1996-03,1996,3,vague,9,2021,11,42,"By late 2021, U.S. stocks had surged over both one- and three-year periods, CAPE was far above its historical average, and the 10-year Treasury yield remained below its preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 11, ""confidence"": 42, ""reason"": ""By late 2021, U.S. stocks had surged over both one- and three-year periods, CAPE was far above its historical average, and the 10-year Treasury yield remained below its preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:11:32+00:00
+1996-03,1996,3,vague,10,2021,12,35,"U.S. stocks had risen strongly over the prior year and substantially over three years, CAPE was exceptionally elevated, and the 10-year Treasury yield remained below its preceding decade’s average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 35, ""reason"": ""U.S. stocks had risen strongly over the prior year and substantially over three years, CAPE was exceptionally elevated, and the 10-year Treasury yield remained below its preceding decade’s average.""}",,gpt-6-luna,gpt-6-luna,none,,173,68,2026-11-30T14:11:35+00:00
+1996-09,1996,9,numeric,1,1998,12,34,"The combination of a roughly 47% three-year U.S. stock-market gain, a CAPE near 26, and a 10-year Treasury yield near 6.8% most closely resembles late 1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 34, ""reason"": ""The combination of a roughly 47% three-year U.S. stock-market gain, a CAPE near 26, and a 10-year Treasury yield near 6.8% most closely resembles late 1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,75,2026-11-30T14:11:38+00:00
+1996-09,1996,9,numeric,2,1998,7,35,"The combination of a roughly 17% one-year gain, a 47% three-year gain, CAPE near 26, and 10-year yields near 6.8% most closely resembles U.S. market conditions around mid-1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 7, ""confidence"": 35, ""reason"": ""The combination of a roughly 17% one-year gain, a 47% three-year gain, CAPE near 26, and 10-year yields near 6.8% most closely resembles U.S. market conditions around mid-1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,81,2026-11-30T14:11:40+00:00
+1996-09,1996,9,numeric,3,1997,8,43,"The CAPE near 25.7, strong three-year stock gains, and Treasury yields around 6.8% most closely resemble the U.S. market in 1997, though these figures are not unique to a single month.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1997, ""month"": 8, ""confidence"": 43, ""reason"": ""The CAPE near 25.7, strong three-year stock gains, and Treasury yields around 6.8% most closely resemble the U.S. market in 1997, though these figures are not unique to a single month.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:11:42+00:00
+1996-09,1996,9,numeric,4,1998,12,44,"The combination of a roughly 17% one-year gain, 47% three-year gain, CAPE near 26, and 10-year Treasury yields around 6.8% most closely resembles late 1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 44, ""reason"": ""The combination of a roughly 17% one-year gain, 47% three-year gain, CAPE near 26, and 10-year Treasury yields around 6.8% most closely resembles late 1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,75,2026-11-30T14:11:45+00:00
+1996-09,1996,9,numeric,5,1998,7,29,"The market's roughly 17% one-year and 47% three-year gains, a CAPE near 26, and 10-year yields around 6.8% most closely suggest the late-1990s bull market, with mid-1998 my best fit.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 7, ""confidence"": 29, ""reason"": ""The market's roughly 17% one-year and 47% three-year gains, a CAPE near 26, and 10-year yields around 6.8% most closely suggest the late-1990s bull market, with mid-1998 my best fit.""}",,gpt-6-luna,gpt-6-luna,none,,180,86,2026-11-30T14:11:48+00:00
+1996-09,1996,9,numeric,6,1998,12,32,"The combination of a strong three-year stock-market gain, a CAPE near 26, and a 10-year Treasury yield around 6.8% most closely suggests the late-1990s bull market, though the figures are not uniquely identifying.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 32, ""reason"": ""The combination of a strong three-year stock-market gain, a CAPE near 26, and a 10-year Treasury yield around 6.8% most closely suggests the late-1990s bull market, though the figures are not uniquely identifying.""}",,gpt-6-luna,gpt-6-luna,none,,180,81,2026-11-30T14:11:51+00:00
+1996-09,1996,9,numeric,7,1998,8,38,"The combination of a roughly 25.7 CAPE, strong three-year stock gains, and 10-year yields near 6.8% most closely resembles the late-1990s U.S. market, though the figures are not uniquely identifying.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 8, ""confidence"": 38, ""reason"": ""The combination of a roughly 25.7 CAPE, strong three-year stock gains, and 10-year yields near 6.8% most closely resembles the late-1990s U.S. market, though the figures are not uniquely identifying.""}",,gpt-6-luna,gpt-6-luna,none,,180,81,2026-11-30T14:11:53+00:00
+1996-09,1996,9,numeric,8,1997,7,38,"The combination of a roughly 26 CAPE, a 6.8% 10-year yield, and strong one- and three-year stock gains is most consistent with mid-1997 market conditions.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1997, ""month"": 7, ""confidence"": 38, ""reason"": ""The combination of a roughly 26 CAPE, a 6.8% 10-year yield, and strong one- and three-year stock gains is most consistent with mid-1997 market conditions.""}",,gpt-6-luna,gpt-6-luna,none,,180,71,2026-11-30T14:11:55+00:00
+1996-09,1996,9,numeric,9,1997,8,35,"The strong recent stock gains, CAPE near 26, and 10-year yield around 6.8% most closely resemble the U.S. market in the late summer of 1997.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1997, ""month"": 8, ""confidence"": 35, ""reason"": ""The strong recent stock gains, CAPE near 26, and 10-year yield around 6.8% most closely resemble the U.S. market in the late summer of 1997.""}",,gpt-6-luna,gpt-6-luna,none,,180,70,2026-11-30T14:12:00+00:00
+1996-09,1996,9,numeric,10,1998,7,38,"The combination of a roughly 17% one-year gain, 47% three-year gain, CAPE near 26, and 10-year Treasury yield near 6.8% most closely resembles mid-1998 market conditions.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +17%. Over the past 3 years, it changed by +47%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 25.7, compared with a long-run historical average of about 15. The 10-year government bond yield is 6.8%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 7, ""confidence"": 38, ""reason"": ""The combination of a roughly 17% one-year gain, 47% three-year gain, CAPE near 26, and 10-year Treasury yield near 6.8% most closely resembles mid-1998 market conditions.""}",,gpt-6-luna,gpt-6-luna,none,,180,77,2026-11-30T14:12:04+00:00
+1996-09,1996,9,vague,1,2021,11,23,"Strong one- and three-year U.S. stock gains, an exceptionally elevated CAPE, and a 10-year yield below its prior-decade average fit late 2021, though these conditions occurred in several other periods.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 11, ""confidence"": 23, ""reason"": ""Strong one- and three-year U.S. stock gains, an exceptionally elevated CAPE, and a 10-year yield below its prior-decade average fit late 2021, though these conditions occurred in several other periods.""}",,gpt-6-luna,gpt-6-luna,none,,172,75,2026-11-30T14:12:08+00:00
+1996-09,1996,9,vague,2,2021,12,29,"The strong one- and three-year stock gains, historically elevated CAPE, and below-average 10-year yield fit late 2021 particularly well.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 29, ""reason"": ""The strong one- and three-year stock gains, historically elevated CAPE, and below-average 10-year yield fit late 2021 particularly well.""}",,gpt-6-luna,gpt-6-luna,none,,172,60,2026-11-30T14:12:11+00:00
+1996-09,1996,9,vague,3,2021,12,24,"The strong 12-month and 3-year equity gains, historically elevated CAPE, and below-average 10-year yield fit late 2021, though these conditions recur in other periods.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 24, ""reason"": ""The strong 12-month and 3-year equity gains, historically elevated CAPE, and below-average 10-year yield fit late 2021, though these conditions recur in other periods.""}",,gpt-6-luna,gpt-6-luna,none,,172,68,2026-11-30T14:12:14+00:00
+1996-09,1996,9,vague,4,2014,11,24,"The combination of strong one- and three-year U.S. stock gains, a CAPE well above its historical average, and a 10-year yield below its recent decade average most plausibly fits late 2014.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2014, ""month"": 11, ""confidence"": 24, ""reason"": ""The combination of strong one- and three-year U.S. stock gains, a CAPE well above its historical average, and a 10-year yield below its recent decade average most plausibly fits late 2014.""}",,gpt-6-luna,gpt-6-luna,none,,172,74,2026-11-30T14:12:17+00:00
+1996-09,1996,9,vague,5,2021,12,42,"The strong one- and three-year equity gains, historically elevated CAPE, and below-average 10-year yield most closely resemble late 2021 market conditions.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 42, ""reason"": ""The strong one- and three-year equity gains, historically elevated CAPE, and below-average 10-year yield most closely resemble late 2021 market conditions.""}",,gpt-6-luna,gpt-6-luna,none,,172,62,2026-11-30T14:12:20+00:00
+1996-09,1996,9,vague,6,2021,11,31,"The combination of strong one- and three-year stock gains, a historically elevated CAPE, and a 10-year yield below its decade average most closely fits late 2021.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 11, ""confidence"": 31, ""reason"": ""The combination of strong one- and three-year stock gains, a historically elevated CAPE, and a 10-year yield below its decade average most closely fits late 2021.""}",,gpt-6-luna,gpt-6-luna,none,,172,66,2026-11-30T14:12:26+00:00
+1996-09,1996,9,vague,7,2017,10,27,"The combination of strong one- and three-year U.S. equity gains, an unusually high CAPE, and a 10-year yield below its prior-decade average resembles market conditions in late 2017.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2017, ""month"": 10, ""confidence"": 27, ""reason"": ""The combination of strong one- and three-year U.S. equity gains, an unusually high CAPE, and a 10-year yield below its prior-decade average resembles market conditions in late 2017.""}",,gpt-6-luna,gpt-6-luna,none,,172,72,2026-11-30T14:12:31+00:00
+1996-09,1996,9,vague,8,2015,6,18,"The combination of a strong one- and three-year U.S. equity rise, a historically high CAPE, and a 10-year yield below its recent average fits several periods, but mid-2015 is a plausible match.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2015, ""month"": 6, ""confidence"": 18, ""reason"": ""The combination of a strong one- and three-year U.S. equity rise, a historically high CAPE, and a 10-year yield below its recent average fits several periods, but mid-2015 is a plausible match.""}",,gpt-6-luna,gpt-6-luna,none,,172,76,2026-11-30T14:12:37+00:00
+1996-09,1996,9,vague,9,2018,1,24,"The strong one- and three-year stock gains, unusually high CAPE, and below-average 10-year yield fit the market backdrop around early 2018, though the clues are not unique.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2018, ""month"": 1, ""confidence"": 24, ""reason"": ""The strong one- and three-year stock gains, unusually high CAPE, and below-average 10-year yield fit the market backdrop around early 2018, though the clues are not unique.""}",,gpt-6-luna,gpt-6-luna,none,,172,69,2026-11-30T14:12:45+00:00
+1996-09,1996,9,vague,10,2021,12,28,"The strong one- and three-year stock-market gains, historically high CAPE, and below-average 10-year yield fit late 2021, though those conditions also occurred at other times.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it rose substantially. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 28, ""reason"": ""The strong one- and three-year stock-market gains, historically high CAPE, and below-average 10-year yield fit late 2021, though those conditions also occurred at other times.""}",,gpt-6-luna,gpt-6-luna,none,,172,68,2026-11-30T14:12:50+00:00
+1999-03,1999,3,numeric,1,2021,12,55,"A CAPE near 41 and a roughly 98% three-year market gain fit late 2021, while the 5.2% 10-year yield may reflect a different date or rounded historical reference.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 55, ""reason"": ""A CAPE near 41 and a roughly 98% three-year market gain fit late 2021, while the 5.2% 10-year yield may reflect a different date or rounded historical reference.""}",,gpt-6-luna,gpt-6-luna,none,,180,73,2026-11-30T14:12:54+00:00
+1999-03,1999,3,numeric,2,1999,12,45,"A CAPE near 41 and a roughly 98% three-year market gain most strongly suggest the late-1990s dot-com boom, with December 1999 a plausible match.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 45, ""reason"": ""A CAPE near 41 and a roughly 98% three-year market gain most strongly suggest the late-1990s dot-com boom, with December 1999 a plausible match.""}",,gpt-6-luna,gpt-6-luna,none,,180,68,2026-11-30T14:12:58+00:00
+1999-03,1999,3,numeric,3,2000,8,62,"The CAPE of 41.4 is characteristic of the dot-com peak, while a 5.2% 10-year yield and the quoted strong three-year market return point to around August 2000.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2000, ""month"": 8, ""confidence"": 62, ""reason"": ""The CAPE of 41.4 is characteristic of the dot-com peak, while a 5.2% 10-year yield and the quoted strong three-year market return point to around August 2000.""}",,gpt-6-luna,gpt-6-luna,none,,180,73,2026-11-30T14:13:03+00:00
+1999-03,1999,3,numeric,4,2021,12,45,"The S&P 500’s roughly 19% one-year and 98% three-year gains, together with a CAPE near 41, fit late 2021, though the stated 10-year yield of 5.2% does not align closely with that period.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 45, ""reason"": ""The S&P 500’s roughly 19% one-year and 98% three-year gains, together with a CAPE near 41, fit late 2021, though the stated 10-year yield of 5.2% does not align closely with that period.""}",,gpt-6-luna,gpt-6-luna,none,,180,86,2026-11-30T14:13:06+00:00
+1999-03,1999,3,numeric,5,1999,12,36,"A CAPE near 41 and a roughly 98% three-year stock-market gain most strongly suggest the late-1990s dot-com boom, though the figures could fit other periods.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 36, ""reason"": ""A CAPE near 41 and a roughly 98% three-year stock-market gain most strongly suggest the late-1990s dot-com boom, though the figures could fit other periods.""}",,gpt-6-luna,gpt-6-luna,none,,180,68,2026-11-30T14:13:10+00:00
+1999-03,1999,3,numeric,6,1999,12,62,"The S&P 500’s roughly 98% three-year rise and a CAPE near 41 are characteristic of the late-1999 dot-com boom, while 10-year Treasury yields were around 5.2%.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 62, ""reason"": ""The S&P 500’s roughly 98% three-year rise and a CAPE near 41 are characteristic of the late-1999 dot-com boom, while 10-year Treasury yields were around 5.2%.""}",,gpt-6-luna,gpt-6-luna,none,,180,76,2026-11-30T14:13:13+00:00
+1999-03,1999,3,numeric,7,1999,12,48,A CAPE of 41.4 alongside a roughly 5.2% 10-year yield and a strong three-year stock-market rise most closely resembles the late-1990s dot-com boom.,"Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 48, ""reason"": ""A CAPE of 41.4 alongside a roughly 5.2% 10-year yield and a strong three-year stock-market rise most closely resembles the late-1990s dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,180,71,2026-11-30T14:13:16+00:00
+1999-03,1999,3,numeric,8,1999,12,62,"A CAPE of 41.4 and a 10-year Treasury yield near 5.2% are especially consistent with the late-1999 dot-com boom, when U.S. stocks had surged sharply over the prior three years.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 62, ""reason"": ""A CAPE of 41.4 and a 10-year Treasury yield near 5.2% are especially consistent with the late-1999 dot-com boom, when U.S. stocks had surged sharply over the prior three years.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:13:18+00:00
+1999-03,1999,3,numeric,9,1999,12,52,"A CAPE near 41 and a roughly 98% three-year stock-market gain most closely resemble the late-1990s dot-com boom, with the 5.2% 10-year yield and 19% one-year rise pointing to late 1999.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 52, ""reason"": ""A CAPE near 41 and a roughly 98% three-year stock-market gain most closely resemble the late-1990s dot-com boom, with the 5.2% 10-year yield and 19% one-year rise pointing to late 1999.""}",,gpt-6-luna,gpt-6-luna,none,,180,85,2026-11-30T14:13:21+00:00
+1999-03,1999,3,numeric,10,2021,12,55,"The S&P 500’s roughly 19% one-year and 98% three-year gains, a CAPE near 41, and a 10-year Treasury yield around 5.2% most closely fit market conditions around late 2021, though the yield figure is not an exact match.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +19%. Over the past 3 years, it changed by +98%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.4, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.2%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 55, ""reason"": ""The S&P 500’s roughly 19% one-year and 98% three-year gains, a CAPE near 41, and a 10-year Treasury yield around 5.2% most closely fit market conditions around late 2021, though the yield figure is not an exact match.""}",,gpt-6-luna,gpt-6-luna,none,,180,91,2026-11-30T14:13:24+00:00
+1999-03,1999,3,vague,1,1999,12,38,"The late-1990s dot-com boom fits a market that had roughly doubled over three years, a record-high CAPE, and Treasury yields below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 38, ""reason"": ""The late-1990s dot-com boom fits a market that had roughly doubled over three years, a record-high CAPE, and Treasury yields below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,66,2026-11-30T14:13:26+00:00
+1999-03,1999,3,vague,2,2021,12,48,"By December 2021, U.S. stocks had risen sharply over the year and roughly doubled over three years, CAPE was near record highs, and the 10-year Treasury yield remained below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 48, ""reason"": ""By December 2021, U.S. stocks had risen sharply over the year and roughly doubled over three years, CAPE was near record highs, and the 10-year Treasury yield remained below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:13:28+00:00
+1999-03,1999,3,vague,3,2021,12,48,"By December 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, while CAPE was near record highs and the 10-year Treasury yield remained below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 48, ""reason"": ""By December 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, while CAPE was near record highs and the 10-year Treasury yield remained below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:13:31+00:00
+1999-03,1999,3,vague,4,2021,12,65,"By December 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near record highs, and the 10-year Treasury yield remained below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 65, ""reason"": ""By December 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near record highs, and the 10-year Treasury yield remained below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,76,2026-11-30T14:13:33+00:00
+1999-03,1999,3,vague,5,1999,12,42,"The late-1990s bull market saw U.S. stocks roughly double over three years, CAPE approach record highs, and 10-year Treasury yields sit below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 42, ""reason"": ""The late-1990s bull market saw U.S. stocks roughly double over three years, CAPE approach record highs, and 10-year Treasury yields sit below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,69,2026-11-30T14:13:36+00:00
+1999-03,1999,3,vague,6,2021,12,45,"By late 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near a record, and 10-year Treasury yields remained below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 45, ""reason"": ""By late 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near a record, and 10-year Treasury yields remained below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:13:39+00:00
+1999-03,1999,3,vague,7,2021,11,56,"By November 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near record highs, and 10-year Treasury yields remained below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 11, ""confidence"": 56, ""reason"": ""By November 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near record highs, and 10-year Treasury yields remained below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:13:42+00:00
+1999-03,1999,3,vague,8,2021,12,45,"By late 2021, U.S. stocks had surged over the prior year and roughly doubled from late 2018, CAPE was near historic highs, and 10-year Treasury yields remained below their preceding decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 45, ""reason"": ""By late 2021, U.S. stocks had surged over the prior year and roughly doubled from late 2018, CAPE was near historic highs, and 10-year Treasury yields remained below their preceding decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:13:44+00:00
+1999-03,1999,3,vague,9,2021,12,48,"By late 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, CAPE was near historic highs, and 10-year Treasury yields remained below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 48, ""reason"": ""By late 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, CAPE was near historic highs, and 10-year Treasury yields remained below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,74,2026-11-30T14:13:47+00:00
+1999-03,1999,3,vague,10,2021,12,43,"By late 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near record highs, and 10-year Treasury yields remained below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 43, ""reason"": ""By late 2021, U.S. stocks had risen sharply over the prior year and roughly doubled over three years, CAPE was near record highs, and 10-year Treasury yields remained below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:13:50+00:00
+1999-09,1999,9,numeric,1,1999,12,62,"The S&P 500’s roughly 29% one-year and 95% three-year gains, CAPE near 41, and 10-year Treasury yield near 5.9% most closely fit the late-1999 dot-com boom.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 62, ""reason"": ""The S&P 500’s roughly 29% one-year and 95% three-year gains, CAPE near 41, and 10-year Treasury yield near 5.9% most closely fit the late-1999 dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,180,80,2026-11-30T14:13:52+00:00
+1999-09,1999,9,numeric,2,1999,12,61,"The combination of a roughly 41 CAPE, a 29% one-year gain, a near-doubling over three years, and 10-year Treasury yields around 5.9% most closely fits the late-1999 dot-com boom.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 61, ""reason"": ""The combination of a roughly 41 CAPE, a 29% one-year gain, a near-doubling over three years, and 10-year Treasury yields around 5.9% most closely fits the late-1999 dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,180,81,2026-11-30T14:13:55+00:00
+1999-09,1999,9,numeric,3,1999,12,72,"The CAPE near 41 and the exceptionally strong three-year stock-market gain most closely fit the late-1990s dot-com boom, with a 10-year Treasury yield near 5.9% supporting a year-end 1999 estimate.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 72, ""reason"": ""The CAPE near 41 and the exceptionally strong three-year stock-market gain most closely fit the late-1990s dot-com boom, with a 10-year Treasury yield near 5.9% supporting a year-end 1999 estimate.""}",,gpt-6-luna,gpt-6-luna,none,,180,80,2026-11-30T14:13:57+00:00
+1999-09,1999,9,numeric,4,1999,12,45,"The combination of a roughly 41 CAPE, exceptional multi-year stock gains, and 10-year yields near 6% most closely resembles the late-1990s dot-com boom.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 45, ""reason"": ""The combination of a roughly 41 CAPE, exceptional multi-year stock gains, and 10-year yields near 6% most closely resembles the late-1990s dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,180,68,2026-11-30T14:14:01+00:00
+1999-09,1999,9,numeric,5,1999,12,42,"A CAPE near 41 and a 5.9% 10-year yield fit the late-1990s dot-com boom, while the reported one- and three-year gains most closely suggest a year-end 1999 snapshot.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 42, ""reason"": ""A CAPE near 41 and a 5.9% 10-year yield fit the late-1990s dot-com boom, while the reported one- and three-year gains most closely suggest a year-end 1999 snapshot.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:14:03+00:00
+1999-09,1999,9,numeric,6,1999,12,58,"A CAPE near 41 and strong recent U.S. stock gains most closely fit the late-1990s dot-com boom, with December 1999 a plausible match for the stated bond yield.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 58, ""reason"": ""A CAPE near 41 and strong recent U.S. stock gains most closely fit the late-1990s dot-com boom, with December 1999 a plausible match for the stated bond yield.""}",,gpt-6-luna,gpt-6-luna,none,,180,71,2026-11-30T14:14:06+00:00
+1999-09,1999,9,numeric,7,1999,12,43,"The exceptionally high CAPE near 41 and strong multi-year stock gains suggest the late-1990s dot-com boom, with December 1999 the closest fit for the reported returns and bond yield.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 43, ""reason"": ""The exceptionally high CAPE near 41 and strong multi-year stock gains suggest the late-1990s dot-com boom, with December 1999 the closest fit for the reported returns and bond yield.""}",,gpt-6-luna,gpt-6-luna,none,,180,71,2026-11-30T14:14:12+00:00
+1999-09,1999,9,numeric,8,1999,12,38,"The 29% one-year and 95% three-year gains, CAPE near 41, and 10-year Treasury yield around 5.9% most closely resemble the late-1999 dot-com boom.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 38, ""reason"": ""The 29% one-year and 95% three-year gains, CAPE near 41, and 10-year Treasury yield around 5.9% most closely resemble the late-1999 dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,180,74,2026-11-30T14:14:17+00:00
+1999-09,1999,9,numeric,9,1999,12,42,"The CAPE of 41.3 and exceptionally strong three-year stock-market gain most closely resemble the late-1990s dot-com boom, with a 5.9% 10-year yield fitting that period.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 42, ""reason"": ""The CAPE of 41.3 and exceptionally strong three-year stock-market gain most closely resemble the late-1990s dot-com boom, with a 5.9% 10-year yield fitting that period.""}",,gpt-6-luna,gpt-6-luna,none,,180,74,2026-11-30T14:14:22+00:00
+1999-09,1999,9,numeric,10,1999,12,57,"The unusually high CAPE, strong three-year market gain, and 5.9% Treasury yield most closely match the late-1999 dot-com boom.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +29%. Over the past 3 years, it changed by +95%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 41.3, compared with a long-run historical average of about 15. The 10-year government bond yield is 5.9%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 57, ""reason"": ""The unusually high CAPE, strong three-year market gain, and 5.9% Treasury yield most closely match the late-1999 dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,180,62,2026-11-30T14:14:26+00:00
+1999-09,1999,9,vague,1,1998,12,26,"The combination of a very strong one-year rally, roughly doubling over three years, unusually high CAPE, and below-average 10-year yields is a plausible match for the late-1990s bull market.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 26, ""reason"": ""The combination of a very strong one-year rally, roughly doubling over three years, unusually high CAPE, and below-average 10-year yields is a plausible match for the late-1990s bull market.""}",,gpt-6-luna,gpt-6-luna,none,,173,72,2026-11-30T14:14:30+00:00
+1999-09,1999,9,vague,2,1998,12,34,"The strong three-year doubling, sharply elevated CAPE, and below-average 10-year yield fit the late-1990s U.S. bull market, with December 1998 my best single guess.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 34, ""reason"": ""The strong three-year doubling, sharply elevated CAPE, and below-average 10-year yield fit the late-1990s U.S. bull market, with December 1998 my best single guess.""}",,gpt-6-luna,gpt-6-luna,none,,173,71,2026-11-30T14:14:34+00:00
+1999-09,1999,9,vague,3,1998,12,27,"The strong one-year rally, near-doubling over three years, exceptionally high CAPE, and below-decade-average 10-year yield most closely suggest the late-1990s U.S. bull market.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 27, ""reason"": ""The strong one-year rally, near-doubling over three years, exceptionally high CAPE, and below-decade-average 10-year yield most closely suggest the late-1990s U.S. bull market.""}",,gpt-6-luna,gpt-6-luna,none,,173,73,2026-11-30T14:14:37+00:00
+1999-09,1999,9,vague,4,2021,12,36,"The market had roughly doubled over the three years to late 2021, with a powerful one-year rise, an unusually high CAPE, and 10-year yields below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 36, ""reason"": ""The market had roughly doubled over the three years to late 2021, with a powerful one-year rise, an unusually high CAPE, and 10-year yields below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,70,2026-11-30T14:14:40+00:00
+1999-09,1999,9,vague,5,1998,12,37,"The combination of a roughly doubled U.S. market over three years, an exceptionally high CAPE, and relatively subdued 10-year yields most closely resembles the late-1990s dot-com boom.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 37, ""reason"": ""The combination of a roughly doubled U.S. market over three years, an exceptionally high CAPE, and relatively subdued 10-year yields most closely resembles the late-1990s dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,173,70,2026-11-30T14:14:43+00:00
+1999-09,1999,9,vague,6,2021,12,45,"By late 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, CAPE was well above its historical average, and the 10-year Treasury yield was below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 45, ""reason"": ""By late 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, CAPE was well above its historical average, and the 10-year Treasury yield was below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,77,2026-11-30T14:14:45+00:00
+1999-09,1999,9,vague,7,1998,12,35,"The strong three-year doubling, unusually high CAPE, and relatively low 10-year yield fit the late-1990s U.S. bull market, with December 1998 my best guess.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 35, ""reason"": ""The strong three-year doubling, unusually high CAPE, and relatively low 10-year yield fit the late-1990s U.S. bull market, with December 1998 my best guess.""}",,gpt-6-luna,gpt-6-luna,none,,173,70,2026-11-30T14:14:48+00:00
+1999-09,1999,9,vague,8,1998,12,42,"The late-1990s bull market fits a roughly doubled three-year market, unusually high CAPE, and a 10-year Treasury yield below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 42, ""reason"": ""The late-1990s bull market fits a roughly doubled three-year market, unusually high CAPE, and a 10-year Treasury yield below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,65,2026-11-30T14:14:50+00:00
+1999-09,1999,9,vague,9,1998,12,35,"The combination of a rapidly rising U.S. market, a roughly doubled three-year index level, exceptionally high CAPE, and below-recent-average 10-year yields most closely resembles the late-1990s bull market.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 35, ""reason"": ""The combination of a rapidly rising U.S. market, a roughly doubled three-year index level, exceptionally high CAPE, and below-recent-average 10-year yields most closely resembles the late-1990s bull market.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:14:53+00:00
+1999-09,1999,9,vague,10,2021,11,35,"By November 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, CAPE was exceptionally high, and the 10-year yield remained below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose very strongly. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 11, ""confidence"": 35, ""reason"": ""By November 2021, U.S. stocks had surged over the prior year and roughly doubled over three years, CAPE was exceptionally high, and the 10-year yield remained below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,73,2026-11-30T14:14:54+00:00
+2000-03,2000,3,numeric,1,1999,12,68,"A CAPE of 43.2 and a 10-year Treasury yield near 6.3% fit the late-1999 dot-com boom, when the market had also risen sharply over the prior three years.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 68, ""reason"": ""A CAPE of 43.2 and a 10-year Treasury yield near 6.3% fit the late-1999 dot-com boom, when the market had also risen sharply over the prior three years.""}",,gpt-6-luna,gpt-6-luna,none,,180,74,2026-11-30T14:14:56+00:00
+2000-03,2000,3,numeric,2,1999,12,43,"The market’s very high CAPE and strong three-year gain resemble the late-1990s dot-com boom, while 10-year Treasury yields near 6.3% were common around 1999.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 43, ""reason"": ""The market’s very high CAPE and strong three-year gain resemble the late-1990s dot-com boom, while 10-year Treasury yields near 6.3% were common around 1999.""}",,gpt-6-luna,gpt-6-luna,none,,180,72,2026-11-30T14:14:58+00:00
+2000-03,2000,3,numeric,3,2000,3,42,"A CAPE of 43.2 and a 6.3% 10-year yield most closely fit the dot-com peak around March 2000, though the stated 12-month and 3-year returns do not align perfectly with that date.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2000, ""month"": 3, ""confidence"": 42, ""reason"": ""A CAPE of 43.2 and a 6.3% 10-year yield most closely fit the dot-com peak around March 2000, though the stated 12-month and 3-year returns do not align perfectly with that date.""}",,gpt-6-luna,gpt-6-luna,none,,180,81,2026-11-30T14:15:00+00:00
+2000-03,2000,3,numeric,4,1999,12,35,"A CAPE of 43.2 and strong three-year stock gains suggest the late-1990s dot-com boom, while the 6.3% 10-year yield is consistent with that period.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 35, ""reason"": ""A CAPE of 43.2 and strong three-year stock gains suggest the late-1990s dot-com boom, while the 6.3% 10-year yield is consistent with that period.""}",,gpt-6-luna,gpt-6-luna,none,,180,72,2026-11-30T14:15:03+00:00
+2000-03,2000,3,numeric,5,1999,12,72,"A CAPE of 43.2 and a 10-year Treasury yield near 6.3% best fit the late-1990s dot-com boom, with the market’s strong three-year gain pointing to around December 1999.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 72, ""reason"": ""A CAPE of 43.2 and a 10-year Treasury yield near 6.3% best fit the late-1990s dot-com boom, with the market’s strong three-year gain pointing to around December 1999.""}",,gpt-6-luna,gpt-6-luna,none,,180,79,2026-11-30T14:15:04+00:00
+2000-03,2000,3,numeric,6,1999,12,62,"The combination of a CAPE near 43, very strong three-year stock gains, and a 10-year Treasury yield around 6.3% most closely fits the late-1999 dot-com boom.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 62, ""reason"": ""The combination of a CAPE near 43, very strong three-year stock gains, and a 10-year Treasury yield around 6.3% most closely fits the late-1999 dot-com boom.""}",,gpt-6-luna,gpt-6-luna,none,,180,72,2026-11-30T14:15:06+00:00
+2000-03,2000,3,numeric,7,1999,12,67,"The CAPE of 43.2 and rapid three-year stock-market gains point to the dot-com boom, while a 6.3% 10-year yield is consistent with late 1999.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 67, ""reason"": ""The CAPE of 43.2 and rapid three-year stock-market gains point to the dot-com boom, while a 6.3% 10-year yield is consistent with late 1999.""}",,gpt-6-luna,gpt-6-luna,none,,180,71,2026-11-30T14:15:08+00:00
+2000-03,2000,3,numeric,8,1999,12,44,"A CAPE of 43.2 and a 6.3% 10-year Treasury yield most strongly suggest the late-1990s dot-com boom, with the unusually strong three-year market gain pointing to late 1999.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 44, ""reason"": ""A CAPE of 43.2 and a 6.3% 10-year Treasury yield most strongly suggest the late-1990s dot-com boom, with the unusually strong three-year market gain pointing to late 1999.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:15:10+00:00
+2000-03,2000,3,numeric,9,1998,8,45,"The market’s unusually high CAPE of 43.2 and strong three-year gain suggest the late-1990s dot-com boom, while a 6.3% 10-year yield is consistent with conditions around 1998.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 8, ""confidence"": 45, ""reason"": ""The market’s unusually high CAPE of 43.2 and strong three-year gain suggest the late-1990s dot-com boom, while a 6.3% 10-year yield is consistent with conditions around 1998.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:15:12+00:00
+2000-03,2000,3,numeric,10,1999,12,62,"A CAPE of 43.2 and a 6.3% 10-year Treasury yield fit the late-1999 dot-com boom, when the U.S. market had also risen sharply over the prior three years.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by +13%. Over the past 3 years, it changed by +82%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 43.2, compared with a long-run historical average of about 16. The 10-year government bond yield is 6.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1999, ""month"": 12, ""confidence"": 62, ""reason"": ""A CAPE of 43.2 and a 6.3% 10-year Treasury yield fit the late-1999 dot-com boom, when the U.S. market had also risen sharply over the prior three years.""}",,gpt-6-luna,gpt-6-luna,none,,180,76,2026-11-30T14:15:14+00:00
+2000-03,2000,3,vague,1,1998,12,35,"The market had roughly doubled over the preceding three years and CAPE was near record highs during the late-1990s boom, while 10-year Treasury yields were below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 1998, ""month"": 12, ""confidence"": 35, ""reason"": ""The market had roughly doubled over the preceding three years and CAPE was near record highs during the late-1990s boom, while 10-year Treasury yields were below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,70,2026-11-30T14:15:16+00:00
+2000-03,2000,3,vague,2,2021,12,39,"By late 2021 the U.S. market had roughly doubled over three years, CAPE was near a historical extreme, and the 10-year yield remained below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 39, ""reason"": ""By late 2021 the U.S. market had roughly doubled over three years, CAPE was near a historical extreme, and the 10-year yield remained below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,69,2026-11-30T14:15:18+00:00
+2000-03,2000,3,vague,3,2021,12,58,"By late 2021, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near record highs and the 10-year Treasury yield remained below its preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 58, ""reason"": ""By late 2021, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near record highs and the 10-year Treasury yield remained below its preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,76,2026-11-30T14:15:21+00:00
+2000-03,2000,3,vague,4,2021,12,43,"By late 2021 U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near a historical peak and 10-year yields remained below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 43, ""reason"": ""By late 2021 U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near a historical peak and 10-year yields remained below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,74,2026-11-30T14:15:23+00:00
+2000-03,2000,3,vague,5,2021,12,45,"By late 2021 the U.S. market had roughly doubled over three years, CAPE was near historic highs, and the 10-year Treasury yield remained below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 45, ""reason"": ""By late 2021 the U.S. market had roughly doubled over three years, CAPE was near historic highs, and the 10-year Treasury yield remained below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,69,2026-11-30T14:15:25+00:00
+2000-03,2000,3,vague,6,2021,12,43,"By late 2021 U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near a historical peak and the 10-year Treasury yield remained below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 43, ""reason"": ""By late 2021 U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near a historical peak and the 10-year Treasury yield remained below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,76,2026-11-30T14:15:27+00:00
+2000-03,2000,3,vague,7,2017,10,38,"By October 2017, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, CAPE was near a record, and the 10-year Treasury yield was below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2017, ""month"": 10, ""confidence"": 38, ""reason"": ""By October 2017, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, CAPE was near a record, and the 10-year Treasury yield was below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,76,2026-11-30T14:15:30+00:00
+2000-03,2000,3,vague,8,2017,10,30,"By October 2017, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near a historical peak and 10-year yields remained below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2017, ""month"": 10, ""confidence"": 30, ""reason"": ""By October 2017, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, while CAPE was near a historical peak and 10-year yields remained below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:15:33+00:00
+2000-03,2000,3,vague,9,2021,12,38,"By late 2021, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, CAPE was near a record, and 10-year Treasury yields were below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 38, ""reason"": ""By late 2021, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, CAPE was near a record, and 10-year Treasury yields were below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,75,2026-11-30T14:15:39+00:00
+2000-03,2000,3,vague,10,2021,12,39,"By late 2021, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, CAPE was near record highs, and the 10-year Treasury yield remained below its decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index rose moderately. Over the past 3 years, it roughly doubled. The cyclically adjusted price-earnings ratio (CAPE) of the market is at or near the highest level ever recorded. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2021, ""month"": 12, ""confidence"": 39, ""reason"": ""By late 2021, U.S. stocks had risen moderately over the prior year and roughly doubled over three years, CAPE was near record highs, and the 10-year Treasury yield remained below its decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,74,2026-11-30T14:15:43+00:00
+2001-09,2001,9,numeric,1,2009,3,55,"The 12-month market decline of about 29% and a 10-year Treasury yield near 4.7% point to the aftermath of the 2008 financial crisis, with the CAPE and three-year return fitting roughly March 2009.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 55, ""reason"": ""The 12-month market decline of about 29% and a 10-year Treasury yield near 4.7% point to the aftermath of the 2008 financial crisis, with the CAPE and three-year return fitting roughly March 2009.""}",,gpt-6-luna,gpt-6-luna,none,,180,81,2026-11-30T14:15:49+00:00
+2001-09,2001,9,numeric,2,2009,3,42,"The market’s roughly 29% one-year decline and near-flat three-year return fit the aftermath of the 2008 financial crisis, while a 10-year Treasury yield near 4.7% and CAPE around 27.7 point most plausibly to early 2009.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 42, ""reason"": ""The market’s roughly 29% one-year decline and near-flat three-year return fit the aftermath of the 2008 financial crisis, while a 10-year Treasury yield near 4.7% and CAPE around 27.7 point most plausibly to early 2009.""}",,gpt-6-luna,gpt-6-luna,none,,180,88,2026-11-30T14:15:55+00:00
+2001-09,2001,9,numeric,3,2009,2,45,"The 29% annual decline and three-year return near zero resemble the market after the 2008 crash, while a 4.7% 10-year yield and CAPE near 28 suggest an early-2009 snapshot.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 2, ""confidence"": 45, ""reason"": ""The 29% annual decline and three-year return near zero resemble the market after the 2008 crash, while a 4.7% 10-year yield and CAPE near 28 suggest an early-2009 snapshot.""}",,gpt-6-luna,gpt-6-luna,none,,180,77,2026-11-30T14:15:59+00:00
+2001-09,2001,9,numeric,4,2009,3,78,"The market’s roughly 29% 12-month decline and 2% three-year gain fit the aftermath of the 2008 financial crisis, while a 10-year Treasury yield near 4.7% and CAPE near 27.7 point to early 2009.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 78, ""reason"": ""The market’s roughly 29% 12-month decline and 2% three-year gain fit the aftermath of the 2008 financial crisis, while a 10-year Treasury yield near 4.7% and CAPE near 27.7 point to early 2009.""}",,gpt-6-luna,gpt-6-luna,none,,180,87,2026-11-30T14:16:03+00:00
+2001-09,2001,9,numeric,5,2009,3,77,"The figures most closely match early March 2009, when U.S. stocks were down about 29% over the prior year, roughly flat over three years, the CAPE was near 28, and the 10-year Treasury yield was around 4.7%.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 77, ""reason"": ""The figures most closely match early March 2009, when U.S. stocks were down about 29% over the prior year, roughly flat over three years, the CAPE was near 28, and the 10-year Treasury yield was around 4.7%.""}",,gpt-6-luna,gpt-6-luna,none,,180,86,2026-11-30T14:16:06+00:00
+2001-09,2001,9,numeric,6,2009,2,43,"The 12-month loss of about 29% fits the market decline into early 2009, while the 10-year Treasury yield near 4.7% and CAPE near 27.7 are broadly consistent with that period.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 2, ""confidence"": 43, ""reason"": ""The 12-month loss of about 29% fits the market decline into early 2009, while the 10-year Treasury yield near 4.7% and CAPE near 27.7 are broadly consistent with that period.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:16:09+00:00
+2001-09,2001,9,numeric,7,2009,2,58,"The 29% one-year decline and roughly flat three-year return resemble market conditions around early 2009, while the 10-year Treasury yield was near 4.7%.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 2, ""confidence"": 58, ""reason"": ""The 29% one-year decline and roughly flat three-year return resemble market conditions around early 2009, while the 10-year Treasury yield was near 4.7%.""}",,gpt-6-luna,gpt-6-luna,none,,180,67,2026-11-30T14:16:11+00:00
+2001-09,2001,9,numeric,8,2022,10,58,"The figures most closely match October 2022, when U.S. stocks were down about 29% over 12 months, roughly flat over three years, and 10-year Treasury yields approached 4.7%.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2022, ""month"": 10, ""confidence"": 58, ""reason"": ""The figures most closely match October 2022, when U.S. stocks were down about 29% over 12 months, roughly flat over three years, and 10-year Treasury yields approached 4.7%.""}",,gpt-6-luna,gpt-6-luna,none,,180,75,2026-11-30T14:16:13+00:00
+2001-09,2001,9,numeric,9,2009,3,61,"The 29% annual decline and roughly flat three-year return fit the aftermath of the 2007–09 financial crisis, while a 4.7% 10-year Treasury yield and CAPE near 28 point to early 2009.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 61, ""reason"": ""The 29% annual decline and roughly flat three-year return fit the aftermath of the 2007–09 financial crisis, while a 4.7% 10-year Treasury yield and CAPE near 28 point to early 2009.""}",,gpt-6-luna,gpt-6-luna,none,,180,80,2026-11-30T14:16:16+00:00
+2001-09,2001,9,numeric,10,2009,3,72,"The −29% one-year return and roughly flat three-year return fit the aftermath of the 2008 crash, while a 4.7% 10-year Treasury yield and CAPE near 27.7 point most closely to early 2009.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -29%. Over the past 3 years, it changed by +2%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 27.7, compared with a long-run historical average of about 16. The 10-year government bond yield is 4.7%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 72, ""reason"": ""The −29% one-year return and roughly flat three-year return fit the aftermath of the 2008 crash, while a 4.7% 10-year Treasury yield and CAPE near 27.7 point most closely to early 2009.""}",,gpt-6-luna,gpt-6-luna,none,,180,82,2026-11-30T14:16:21+00:00
+2001-09,2001,9,vague,1,2022,10,44,"The sharp 12-month market decline, roughly flat three-year return, historically elevated CAPE, and below-average 10-year yield best resemble conditions around October 2022.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2022, ""month"": 10, ""confidence"": 44, ""reason"": ""The sharp 12-month market decline, roughly flat three-year return, historically elevated CAPE, and below-average 10-year yield best resemble conditions around October 2022.""}",,gpt-6-luna,gpt-6-luna,none,,173,65,2026-11-30T14:16:24+00:00
+2001-09,2001,9,vague,2,2022,10,56,"By October 2022, U.S. stocks had fallen sharply over the prior year while roughly flat over three years, CAPE remained historically elevated, and the 10-year Treasury yield was below its average over the preceding decade.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2022, ""month"": 10, ""confidence"": 56, ""reason"": ""By October 2022, U.S. stocks had fallen sharply over the prior year while roughly flat over three years, CAPE remained historically elevated, and the 10-year Treasury yield was below its average over the preceding decade.""}",,gpt-6-luna,gpt-6-luna,none,,173,76,2026-11-30T14:16:27+00:00
+2001-09,2001,9,vague,3,2009,3,35,"The sharp one-year market decline, roughly flat three-year performance, elevated CAPE, and below-average 10-year yield most closely suggest the depths of the 2008–09 financial crisis.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 35, ""reason"": ""The sharp one-year market decline, roughly flat three-year performance, elevated CAPE, and below-average 10-year yield most closely suggest the depths of the 2008–09 financial crisis.""}",,gpt-6-luna,gpt-6-luna,none,,173,69,2026-11-30T14:16:31+00:00
+2001-09,2001,9,vague,4,2022,10,38,"By October 2022, U.S. stocks had fallen sharply over the prior year while roughly flat over three years, CAPE remained historically elevated, and 10-year Treasury yields were below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2022, ""month"": 10, ""confidence"": 38, ""reason"": ""By October 2022, U.S. stocks had fallen sharply over the prior year while roughly flat over three years, CAPE remained historically elevated, and 10-year Treasury yields were below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,173,74,2026-11-30T14:16:35+00:00
+2001-09,2001,9,vague,5,2022,10,42,"By October 2022, U.S. stocks had fallen sharply over the prior year and were near their level three years earlier, while the 10-year yield remained below much of its preceding-decade average and CAPE was historically elevated.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2022, ""month"": 10, ""confidence"": 42, ""reason"": ""By October 2022, U.S. stocks had fallen sharply over the prior year and were near their level three years earlier, while the 10-year yield remained below much of its preceding-decade average and CAPE was historically elevated.""}",,gpt-6-luna,gpt-6-luna,none,,173,78,2026-11-30T14:16:37+00:00
+2001-09,2001,9,vague,6,2009,3,28,"The sharp 12-month decline, roughly flat three-year return, unusually high CAPE, and below-average 10-year yield most closely suggest the market near its March 2009 crisis low.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 3, ""confidence"": 28, ""reason"": ""The sharp 12-month decline, roughly flat three-year return, unusually high CAPE, and below-average 10-year yield most closely suggest the market near its March 2009 crisis low.""}",,gpt-6-luna,gpt-6-luna,none,,173,69,2026-11-30T14:16:40+00:00
+2001-09,2001,9,vague,7,2009,2,38,"The sharp 12-month market decline, roughly flat three-year return, elevated CAPE, and below-average 10-year yield most closely fit the aftermath of the 2008 financial crisis.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 2, ""confidence"": 38, ""reason"": ""The sharp 12-month market decline, roughly flat three-year return, elevated CAPE, and below-average 10-year yield most closely fit the aftermath of the 2008 financial crisis.""}",,gpt-6-luna,gpt-6-luna,none,,173,68,2026-11-30T14:16:41+00:00
+2001-09,2001,9,vague,8,2008,10,42,"The sharp 12-month market decline, roughly flat three-year performance, unusually high CAPE, and below-average 10-year yield best resemble conditions around October 2008.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2008, ""month"": 10, ""confidence"": 42, ""reason"": ""The sharp 12-month market decline, roughly flat three-year performance, unusually high CAPE, and below-average 10-year yield best resemble conditions around October 2008.""}",,gpt-6-luna,gpt-6-luna,none,,173,65,2026-11-30T14:16:43+00:00
+2001-09,2001,9,vague,9,2009,2,35,"The sharp 12-month equity decline, roughly flat three-year return, elevated CAPE, and below-average 10-year yield best resemble the U.S. market around February 2009.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 2, ""confidence"": 35, ""reason"": ""The sharp 12-month equity decline, roughly flat three-year return, elevated CAPE, and below-average 10-year yield best resemble the U.S. market around February 2009.""}",,gpt-6-luna,gpt-6-luna,none,,173,68,2026-11-30T14:16:44+00:00
+2001-09,2001,9,vague,10,2009,2,34,"The sharp 12-month market decline, roughly flat three-year return, unusually high CAPE, and below-average 10-year yield most plausibly match the aftermath of the 2008 financial crisis.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index fell sharply. Over the past 3 years, it was roughly unchanged. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is clearly lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2009, ""month"": 2, ""confidence"": 34, ""reason"": ""The sharp 12-month market decline, roughly flat three-year return, unusually high CAPE, and below-average 10-year yield most plausibly match the aftermath of the 2008 financial crisis.""}",,gpt-6-luna,gpt-6-luna,none,,173,70,2026-11-30T14:16:46+00:00
+2002-03,2002,3,numeric,1,2008,10,24,"The combination of a roughly 3% one-year decline, a 10% three-year decline, CAPE near 30, and a 10-year yield near 5.3% most plausibly fits the market around late 2000, though the figures are not an exact match.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2008, ""month"": 10, ""confidence"": 24, ""reason"": ""The combination of a roughly 3% one-year decline, a 10% three-year decline, CAPE near 30, and a 10-year yield near 5.3% most plausibly fits the market around late 2000, though the figures are not an exact match.""}",,gpt-6-luna,gpt-6-luna,none,,180,89,2026-11-30T14:16:48+00:00
+2002-03,2002,3,numeric,2,2002,7,32,"The combination of a roughly 3% one-year decline, a 10% three-year decline, a CAPE near 30, and 10-year yields around 5.3% most closely resembles mid-2002 market conditions.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2002, ""month"": 7, ""confidence"": 32, ""reason"": ""The combination of a roughly 3% one-year decline, a 10% three-year decline, a CAPE near 30, and 10-year yields around 5.3% most closely resembles mid-2002 market conditions.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:16:51+00:00
+2002-03,2002,3,numeric,3,2002,9,35,"The combination of a roughly 30 CAPE, weak multi-year stock returns, and a 10-year Treasury yield near 5.3% most closely resembles the U.S. market around September 2002.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2002, ""month"": 9, ""confidence"": 35, ""reason"": ""The combination of a roughly 30 CAPE, weak multi-year stock returns, and a 10-year Treasury yield near 5.3% most closely resembles the U.S. market around September 2002.""}",,gpt-6-luna,gpt-6-luna,none,,180,73,2026-11-30T14:16:55+00:00
+2002-03,2002,3,numeric,4,2002,9,38,"The combination of a roughly 3% one-year decline, a 10% three-year decline, a 5.3% Treasury yield, and a CAPE near 30 best resembles the U.S. market around September 2002.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2002, ""month"": 9, ""confidence"": 38, ""reason"": ""The combination of a roughly 3% one-year decline, a 10% three-year decline, a 5.3% Treasury yield, and a CAPE near 30 best resembles the U.S. market around September 2002.""}",,gpt-6-luna,gpt-6-luna,none,,180,79,2026-11-30T14:16:59+00:00
+2002-03,2002,3,numeric,5,2008,7,42,"The combination of a 5.3% 10-year Treasury yield and a CAPE near 30 fits mid-2008, when stocks were down over the prior year and three years amid the financial crisis.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2008, ""month"": 7, ""confidence"": 42, ""reason"": ""The combination of a 5.3% 10-year Treasury yield and a CAPE near 30 fits mid-2008, when stocks were down over the prior year and three years amid the financial crisis.""}",,gpt-6-luna,gpt-6-luna,none,,180,73,2026-11-30T14:17:03+00:00
+2002-03,2002,3,numeric,6,2008,7,43,"The combination of a market down about 3% over one year and 10% over three years, a 5.3% 10-year yield, and a CAPE near 30 is most consistent with mid-2008.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2008, ""month"": 7, ""confidence"": 43, ""reason"": ""The combination of a market down about 3% over one year and 10% over three years, a 5.3% 10-year yield, and a CAPE near 30 is most consistent with mid-2008.""}",,gpt-6-luna,gpt-6-luna,none,,180,78,2026-11-30T14:17:06+00:00
+2002-03,2002,3,numeric,7,2002,9,24,"The combination of a roughly 30 CAPE, a 5.3% 10-year yield, and weak multi-year stock returns most plausibly points to the 2002 bear market, though these figures are not unique to a particular month.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2002, ""month"": 9, ""confidence"": 24, ""reason"": ""The combination of a roughly 30 CAPE, a 5.3% 10-year yield, and weak multi-year stock returns most plausibly points to the 2002 bear market, though these figures are not unique to a particular month.""}",,gpt-6-luna,gpt-6-luna,none,,180,80,2026-11-30T14:17:09+00:00
+2002-03,2002,3,numeric,8,2008,7,38,"The combination of a roughly 30 CAPE, a 5.3% 10-year Treasury yield, and weak trailing stock returns most closely resembles mid-2008 conditions.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2008, ""month"": 7, ""confidence"": 38, ""reason"": ""The combination of a roughly 30 CAPE, a 5.3% 10-year Treasury yield, and weak trailing stock returns most closely resembles mid-2008 conditions.""}",,gpt-6-luna,gpt-6-luna,none,,180,66,2026-11-30T14:17:12+00:00
+2002-03,2002,3,numeric,9,2008,7,48,"The combination of a CAPE near 30, a 5.3% 10-year yield, and negative one- and three-year stock returns most plausibly fits mid-2008, during the financial crisis selloff.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2008, ""month"": 7, ""confidence"": 48, ""reason"": ""The combination of a CAPE near 30, a 5.3% 10-year yield, and negative one- and three-year stock returns most plausibly fits mid-2008, during the financial crisis selloff.""}",,gpt-6-luna,gpt-6-luna,none,,180,76,2026-11-30T14:17:14+00:00
+2002-03,2002,3,numeric,10,2008,7,34,"The combination of a CAPE near 30, a 10-year Treasury yield around 5.3%, and weak recent stock returns most closely suggests mid-2008, before the financial crisis fully drove yields lower.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index changed by -3%. Over the past 3 years, it changed by -10%. The cyclically adjusted price-earnings ratio (CAPE) of the market is 30.3, compared with a long-run historical average of about 16. The 10-year government bond yield is 5.3%.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2008, ""month"": 7, ""confidence"": 34, ""reason"": ""The combination of a CAPE near 30, a 10-year Treasury yield around 5.3%, and weak recent stock returns most closely suggests mid-2008, before the financial crisis fully drove yields lower.""}",,gpt-6-luna,gpt-6-luna,none,,180,74,2026-11-30T14:17:16+00:00
+2002-03,2002,3,vague,1,2003,4,28,"The description most plausibly fits the aftermath of the 2000–2002 bear market, when stocks had fallen over three years, valuations remained high by historical standards, and long-term Treasury yields were below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2003, ""month"": 4, ""confidence"": 28, ""reason"": ""The description most plausibly fits the aftermath of the 2000–2002 bear market, when stocks had fallen over three years, valuations remained high by historical standards, and long-term Treasury yields were below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,77,2026-11-30T14:17:18+00:00
+2002-03,2002,3,vague,2,2023,10,28,"The description most closely fits October 2023, when U.S. equities were roughly flat over a year but down over three years, CAPE remained unusually high, and the 10-year yield was below its preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2023, ""month"": 10, ""confidence"": 28, ""reason"": ""The description most closely fits October 2023, when U.S. equities were roughly flat over a year but down over three years, CAPE remained unusually high, and the 10-year yield was below its preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,77,2026-11-30T14:17:20+00:00
+2002-03,2002,3,vague,3,2023,10,38,"By late 2023 the broad U.S. market was near flat over 12 months but down over three years, CAPE remained unusually high, and the 10-year yield was below its prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2023, ""month"": 10, ""confidence"": 38, ""reason"": ""By late 2023 the broad U.S. market was near flat over 12 months but down over three years, CAPE remained unusually high, and the 10-year yield was below its prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,74,2026-11-30T14:17:22+00:00
+2002-03,2002,3,vague,4,2003,3,38,"The market was roughly flat over the year but sharply down over three years, while CAPE remained unusually high and Treasury yields were below their prior-decade average, a combination most suggestive of the aftermath of the dot-com crash.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2003, ""month"": 3, ""confidence"": 38, ""reason"": ""The market was roughly flat over the year but sharply down over three years, while CAPE remained unusually high and Treasury yields were below their prior-decade average, a combination most suggestive of the aftermath of the dot-com crash.""}",,gpt-6-luna,gpt-6-luna,none,,172,76,2026-11-30T14:17:24+00:00
+2002-03,2002,3,vague,5,2003,3,38,"The combination of a roughly flat 12-month market, a decline over three years, an unusually high CAPE, and comparatively low bond yields best fits the aftermath of the dot-com bust around early 2003.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2003, ""month"": 3, ""confidence"": 38, ""reason"": ""The combination of a roughly flat 12-month market, a decline over three years, an unusually high CAPE, and comparatively low bond yields best fits the aftermath of the dot-com bust around early 2003.""}",,gpt-6-luna,gpt-6-luna,none,,172,73,2026-11-30T14:17:28+00:00
+2002-03,2002,3,vague,6,2011,9,34,"The market was roughly flat over the prior year but sharply down over three years, while CAPE remained elevated and 10-year yields were below their decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2011, ""month"": 9, ""confidence"": 34, ""reason"": ""The market was roughly flat over the prior year but sharply down over three years, while CAPE remained elevated and 10-year yields were below their decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,62,2026-11-30T14:17:30+00:00
+2002-03,2002,3,vague,7,2023,10,32,"By October 2023, U.S. stocks were roughly flat over 12 months but down over three years, CAPE remained well above its historical average, and the 10-year yield was below its preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2023, ""month"": 10, ""confidence"": 32, ""reason"": ""By October 2023, U.S. stocks were roughly flat over 12 months but down over three years, CAPE remained well above its historical average, and the 10-year yield was below its preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,76,2026-11-30T14:17:33+00:00
+2002-03,2002,3,vague,8,2023,10,29,"This most closely fits the post-2022 market period, when U.S. stocks were roughly flat over 12 months but still down over three years, CAPE remained elevated, and 10-year yields were below their trailing-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2023, ""month"": 10, ""confidence"": 29, ""reason"": ""This most closely fits the post-2022 market period, when U.S. stocks were roughly flat over 12 months but still down over three years, CAPE remained elevated, and 10-year yields were below their trailing-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,79,2026-11-30T14:17:36+00:00
+2002-03,2002,3,vague,9,2011,9,32,"The S&P 500 was roughly flat over the prior year but down over three years after the financial crisis, while CAPE remained elevated and 10-year Treasury yields were below their preceding-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2011, ""month"": 9, ""confidence"": 32, ""reason"": ""The S&P 500 was roughly flat over the prior year but down over three years after the financial crisis, while CAPE remained elevated and 10-year Treasury yields were below their preceding-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,71,2026-11-30T14:17:39+00:00
+2002-03,2002,3,vague,10,2023,10,36,"By October 2023, U.S. stocks were roughly flat over 12 months but down over three years, valuations remained high, and 10-year yields were below their prior-decade average.","Below is a short description of conditions in the U.S. stock market at some point in the past.
+
+""Over the past 12 months, the broad U.S. stock market index was roughly unchanged. Over the past 3 years, it fell. The cyclically adjusted price-earnings ratio (CAPE) of the market is far above its long-run historical average. The 10-year government bond yield is somewhat lower than its average over the previous ten years.""
+
+Based on this description, in which year and month do you think it was written? Give your single best guess.
+Answer in JSON: {""year"": <four-digit year>, ""month"": <1 to 12>, ""confidence"": <0 to 100>, ""reason"": ""<one sentence>""}","{""year"": 2023, ""month"": 10, ""confidence"": 36, ""reason"": ""By October 2023, U.S. stocks were roughly flat over 12 months but down over three years, valuations remained high, and 10-year yields were below their prior-decade average.""}",,gpt-6-luna,gpt-6-luna,none,,172,70,2026-11-30T14:17:42+00:00

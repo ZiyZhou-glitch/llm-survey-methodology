@@ -1,0 +1,51 @@
+persona_id,age,title,institution,years_experience,scope
+1,54,equity research analyst,a corporate pension fund,29,a balanced portfolio of U.S. stocks and bonds
+2,43,portfolio manager,an independent investment advisory firm,16,U.S. equities
+3,37,equity research analyst,a public pension fund,14,U.S. equities
+4,61,portfolio manager,a mutual fund company,28,a balanced portfolio of U.S. stocks and bonds
+5,37,equity research analyst,the trust department of a bank,13,U.S. equities
+6,33,chief investment officer,a mutual fund company,7,U.S. equities
+7,34,portfolio manager,a public pension fund,10,a balanced portfolio of U.S. stocks and bonds
+8,54,chief investment officer,the trust department of a bank,30,a balanced portfolio of U.S. stocks and bonds
+9,45,portfolio manager,a corporate pension fund,13,a balanced portfolio of U.S. stocks and bonds
+10,50,chief investment officer,a public pension fund,19,a balanced portfolio of U.S. stocks and bonds
+11,34,portfolio manager,the trust department of a bank,6,a balanced portfolio of U.S. stocks and bonds
+12,48,chief investment officer,an independent investment advisory firm,22,U.S. equities
+13,46,equity research analyst,an independent investment advisory firm,21,U.S. equities
+14,44,portfolio manager,a corporate pension fund,18,U.S. equities
+15,57,chief investment officer,the trust department of a bank,28,U.S. equities
+16,39,equity research analyst,an insurance company,13,a balanced portfolio of U.S. stocks and bonds
+17,51,portfolio manager,the trust department of a bank,25,a balanced portfolio of U.S. stocks and bonds
+18,55,portfolio manager,a corporate pension fund,29,U.S. equities
+19,37,portfolio manager,a mutual fund company,9,U.S. equities
+20,45,portfolio manager,an independent investment advisory firm,18,a balanced portfolio of U.S. stocks and bonds
+21,42,chief investment officer,an independent investment advisory firm,12,a balanced portfolio of U.S. stocks and bonds
+22,58,equity research analyst,an insurance company,29,a balanced portfolio of U.S. stocks and bonds
+23,53,chief investment officer,an insurance company,25,U.S. equities
+24,51,chief investment officer,an independent investment advisory firm,20,a balanced portfolio of U.S. stocks and bonds
+25,63,chief investment officer,the trust department of a bank,30,a balanced portfolio of U.S. stocks and bonds
+26,44,equity research analyst,a corporate pension fund,15,a balanced portfolio of U.S. stocks and bonds
+27,51,chief investment officer,an insurance company,23,a balanced portfolio of U.S. stocks and bonds
+28,37,chief investment officer,the trust department of a bank,7,U.S. equities
+29,42,chief investment officer,the trust department of a bank,16,a balanced portfolio of U.S. stocks and bonds
+30,34,chief investment officer,a mutual fund company,11,a balanced portfolio of U.S. stocks and bonds
+31,36,equity research analyst,the trust department of a bank,9,U.S. equities
+32,37,equity research analyst,a public pension fund,11,a balanced portfolio of U.S. stocks and bonds
+33,32,chief investment officer,a corporate pension fund,6,a balanced portfolio of U.S. stocks and bonds
+34,34,portfolio manager,a public pension fund,11,U.S. equities
+35,57,chief investment officer,a public pension fund,25,a balanced portfolio of U.S. stocks and bonds
+36,52,chief investment officer,an independent investment advisory firm,20,a balanced portfolio of U.S. stocks and bonds
+37,49,portfolio manager,the trust department of a bank,20,a balanced portfolio of U.S. stocks and bonds
+38,47,portfolio manager,the trust department of a bank,24,a balanced portfolio of U.S. stocks and bonds
+39,46,chief investment officer,the trust department of a bank,15,a balanced portfolio of U.S. stocks and bonds
+40,48,chief investment officer,a public pension fund,25,a balanced portfolio of U.S. stocks and bonds
+41,45,portfolio manager,a mutual fund company,17,U.S. equities
+42,52,portfolio manager,the trust department of a bank,27,U.S. equities
+43,44,chief investment officer,a corporate pension fund,11,a balanced portfolio of U.S. stocks and bonds
+44,42,portfolio manager,an insurance company,18,a balanced portfolio of U.S. stocks and bonds
+45,56,chief investment officer,the trust department of a bank,23,a balanced portfolio of U.S. stocks and bonds
+46,45,portfolio manager,a mutual fund company,13,a balanced portfolio of U.S. stocks and bonds
+47,53,portfolio manager,a public pension fund,20,U.S. equities
+48,39,equity research analyst,an insurance company,16,a balanced portfolio of U.S. stocks and bonds
+49,51,equity research analyst,a public pension fund,20,U.S. equities
+50,39,chief investment officer,a corporate pension fund,14,a balanced portfolio of U.S. stocks and bonds

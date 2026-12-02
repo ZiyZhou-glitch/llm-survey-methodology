@@ -1,0 +1,32 @@
+# ---- Data that may not be redistributed (see study_A_dotcom/data_log.md, 2026-12-01) ----
+# Yale confidence indices, Shiller data and papers, Yale sample questionnaire
+study_A_dotcom/data_raw/
+study_A_dotcom/data_processed/yale_*
+# Plot of the human confidence indices (a picture of the Yale data)
+study_A_dotcom/figures/human_confidence_*
+
+# ---- Study B: third-party files not included ----
+# Met Office report (Crown copyright)
+study_B_ai2026/sources/
+# Survey of Consumer Finances raw data (download from the Federal Reserve website;
+# the full data set is larger than GitHub's 100 MB limit)
+study_B_ai2026/data_raw/SCFP2025.csv
+study_B_ai2026/data_raw/codebk2025.txt
+study_B_ai2026/data_raw/*.dta
+*.dta.zip
+
+# ---- Keys (never commit) ----
+.env
+*.key
+secrets*
+.streamlit/
+
+# ---- Files created by the system and by Python ----
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ---- R ----
+.Rhistory
+.RData
